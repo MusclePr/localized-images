@@ -1,7 +1,7 @@
 {
   "itzg/minecraft-server:latest": "sha256:97203749135866294a5b50dead60443d59009ccce4f52f7d28bc57ecfae2e513",
   "itzg/mc-proxy:latest": "sha256:8910be8d895fe0b80aba4147aa2e60035450c629c57830cb3d5eac5c6ed4ee58",
-  "itzg/mc-backup:latest": "sha256:3762f38cdf45e3d30959fa0d404dc6246606ac57b709dfb9e471b36cf5ba7969",
+  "itzg/mc-backup:latest": "sha256:eaf160b6b7b5f55f4963498baf490b4b2a3bc0a0f8613037e101b42784bebc45",
   "itzg/minecraft-server:java17": "sha256:ee42da86aeb7712da0c9c13486fba9c183c7a200df10d8c0d34b68ec840cb277",
   "hermsi/ark-server:latest": "null",
   "itzg/minecraft-server:java25": "sha256:10616bc19367da783ab0b5b3116961f303cea36cc2cf344f831ee6d665f8e9e8",
