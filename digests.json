@@ -1,10 +1,10 @@
 {
-  "itzg/minecraft-server:latest": "sha256:a734a7d3599585cf86db0405fa993d3f09f8e6c195c45a9537d2602111922c0a",
+  "itzg/minecraft-server:latest": "sha256:bbbe6cb8e87de08f8c64c494763d5e9d31579ffb75f6f2df542cb98a7200b3ca",
   "itzg/mc-proxy:latest": "sha256:141344755e5bde146b07a31e593fe8bbe5f2c1c0f88546f1b69151d92d03f218",
   "itzg/mc-backup:latest": "sha256:6c60cbb4cd66dbee02218ff9d9efacc9c065bcf72d9d27f867f972b94ff31f82",
-  "itzg/minecraft-server:java17": "sha256:414282f6305acc0efa0b16a4c1e425a883c83ff37cddaf30755aed1111f6868f",
+  "itzg/minecraft-server:java17": "sha256:eb8a9ee9edc88e312ebc1b34bc075c0eca04a3757944c1bd37b4ba0fb20cb48b",
   "hermsi/ark-server:latest": "null",
   "itzg/minecraft-server:java25": "sha256:10616bc19367da783ab0b5b3116961f303cea36cc2cf344f831ee6d665f8e9e8",
-  "itzg/minecraft-server:java21": "sha256:5e5ae1208bf7caafd26a4e40280d508c7bbd6fc968b6526331a2cf6a2cbaa89a",
+  "itzg/minecraft-server:java21": "sha256:2ef3a3982d0f05a121d7b10925c392bd0314e3aa4980f7eac3bc1546690222ea",
   "itzg/mc-proxy:java25": "sha256:141344755e5bde146b07a31e593fe8bbe5f2c1c0f88546f1b69151d92d03f218"
 }
